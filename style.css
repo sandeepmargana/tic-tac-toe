@@ -1,0 +1,26 @@
+body {
+  text-align: center;
+  font-family: Arial;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  width: 300px;
+  margin: 20px auto;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  border: 2px solid black;
+  font-size: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.cell:hover {
+  background-color: #f0f0f0;
+}
